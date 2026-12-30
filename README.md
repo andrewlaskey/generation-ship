@@ -20,7 +20,7 @@ npm run serve
 npm run build
 ```
 
-### Lints and fixes files
+### Lints files
 
 ```
 npm run lint
@@ -28,4 +28,4 @@ npm run lint
 
 ### Customize configuration
 
-See [Configuration Reference](https://cli.vuejs.org/config/).
+See [Configuration Reference](https://vite.dev/config/).
