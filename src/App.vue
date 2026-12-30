@@ -22,8 +22,8 @@
 <script>
 import { ref } from 'vue'
 import Game from './components/Game.vue'
-import Info from './components/Info'
-import GameSelect from './components/GameSelect'
+import Info from './components/Info.vue'
+import GameSelect from './components/GameSelect.vue'
 
 export default {
   name: 'App',
